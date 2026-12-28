@@ -41,8 +41,8 @@ flowchart LR
 ### Successful Feedback scheduled run
 ![Successful Feedback scheduled run](screenshots/03-feedback-scheduled-run.png)
 
-### Successful Reminder scheduled run
-![Successful Reminder scheduled run](screenshots/03-reminder-scheduled-run.png)
+### Successful Reminders scheduled run
+![Successful Reminder scheduled run](screenshots/03-reminders-scheduled-run.png)
 
 ### Reminder email
 ![Reminder email](screenshots/04-reminder-email.png)
