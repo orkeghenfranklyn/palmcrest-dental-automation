@@ -38,8 +38,11 @@ flowchart LR
 ### Feedback request workflow
 ![Feedback request workflow](screenshots/02-feedback-workflow.png)
 
-### Successful scheduled run
-![Successful scheduled run](screenshots/03-scheduled-run.png)
+### Successful Feedback scheduled run
+![Successful Feedback scheduled run](screenshots/03-feedback-scheduled-run.png)
+
+### Successful Reminder scheduled run
+![Successful Reminder scheduled run](screenshots/03-reminder-scheduled-run.png)
 
 ### Reminder email
 ![Reminder email](screenshots/04-reminder-email.png)
